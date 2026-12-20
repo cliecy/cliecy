@@ -1,0 +1,61 @@
+{
+  "user": "cliecy",
+  "groups": [
+    {
+      "key": "1214",
+      "title": "DeepSeek-V4.1-Flash-1214 · recommended builds",
+      "blurb": "Start here. Current release, ready to run.",
+      "match": "^cliecy/DeepSeek-V4\\.1-Flash-1214"
+    },
+    {
+      "key": "1017",
+      "title": "DeepSeek-V4.1-Flash-1017 · builds",
+      "blurb": "Earlier release. Full-size builds.",
+      "match": "^cliecy/DeepSeek-V4\\.1-Flash-1017-(UD-|EXL3)"
+    },
+    {
+      "key": "1017x",
+      "title": "DeepSeek-V4.1-Flash-1017 · pruning / extreme-quant experiments",
+      "blurb": "Experimental checkpoints, published so each step of the 2× RTX 4090 test can be reproduced. Read the eval report first.",
+      "match": "^cliecy/DeepSeek-V4\\.1-Flash-1017-V\\d"
+    },
+    {
+      "key": "data",
+      "title": "Datasets & eval",
+      "blurb": "Reports, tools and measurements.",
+      "match": "^datasets/"
+    },
+    {
+      "key": "spaces",
+      "title": "Spaces",
+      "blurb": "",
+      "match": "^spaces/"
+    },
+    {
+      "key": "other",
+      "title": "Other",
+      "blurb": "",
+      "match": ""
+    }
+  ],
+  "notes": {
+    "cliecy/DeepSeek-V4.1-Flash-1214-GGUF": "Stock llama.cpp / LM Studio. UD-IQ2_S for 2× 96 GB GPUs, UD-IQ2_XS for a 256 GB Mac Studio.",
+    "cliecy/DeepSeek-V4.1-Flash-1214-EXL3-2.73bpw-2xRTXPRO6000": "Max throughput: vLLM + EXL3 on 2× RTX PRO 6000, 1M context, run.sh included.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-EXL3-3bpw-2xRTXPRO6000": "vLLM + EXL3 3 bpw on 2× RTX PRO 6000 for the 1017 release.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-UD-IQ2XS-GGUF": "V0 reference GGUF, needs the bundled llama.cpp build. Re-download shards 1–7 if fetched before 2026-10-19.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V1b-count288-IQ2XS-GGUF": "Best general 25 % cut (288 experts): KLD 0.095, top-1 91.3 %. Use for general chat at smaller size.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V2-reap288-IQ2XS-GGUF": "General 25 % cut by REAP: code holds up best, overall KLD 0.134.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V1-count288-oldimatrix-IQ2XS-GGUF": "Negative result (Japanese collapses). Reproduction only.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V6-codezh-reap192-IQ2XS-GGUF": "Chinese coding only, 192 experts: HumanEval-zh 89.0 %. Prose loops.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V6e-codezh-reap176gen16-IQ2XS-GGUF": "Chinese coding + 16 general experts: HumanEval-zh 85.4 %, better non-code text. Tool calls broken.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V6c-codezh-count192-IQ2XS-GGUF": "Negative result (count ranking, HumanEval-zh 70.7 %). Reproduction only.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V6d-codezh-mixed192-IQ2XS-GGUF": "Not evaluated, superseded by V6e.",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V3-IQ1S-GGUF": "All experts IQ1_S, no pruning: quantization-only step, fails (top-1 77.8 %).",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V3-320-IQ1S-GGUF": "IQ1_S, 320 experts, ~89 GiB on GPU (2× 4090 candidate). Fails (top-1 77.1 %).",
+    "cliecy/DeepSeek-V4.1-Flash-1017-V3-304-IQ1S-GGUF": "IQ1_S, 304 experts. Evaluation pending.",
+    "datasets/cliecy/DeepSeek-V4.1-Flash-1017-pruning-eval": "Full report, tools and data for the 1017 pruning / extreme-quant experiments."
+  },
+  "quant": {
+    "cliecy/DeepSeek-V4.1-Flash-1214-GGUF": "UD-IQ2_S · UD-IQ2_XS"
+  }
+}

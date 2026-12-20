@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cliecy · Hugging Face dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1><a href="https://huggingface.co/cliecy">cliecy</a> <span class="muted">· Hugging Face dashboard</span></h1>
+    <p class="muted">Live numbers from the public Hugging Face API, loaded in your browser. “DL 30 d” = downloads in the last 30 days, “DL all” = all time.</p>
+  </div>
+  <nav>
+    <a href="https://huggingface.co/cliecy">HF profile</a>
+    <a href="https://github.com/cliecy">GitHub</a>
+  </nav>
+</header>
+
+<section id="totals" class="totals"></section>
+<main id="groups"><p class="muted">Loading…</p></main>
+
+<footer class="muted">
+  Updated <span id="stamp">–</span> · <a href="https://huggingface.co/docs/hub/api">HF Hub API</a> · no login, no secrets.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-cards.yml"]
+    paths: [".github/workflows/profile-cards.yml", ".github/scripts/**", "hf/dashboard/catalog.json"]
 
 permissions:
   contents: write
@@ -162,6 +162,10 @@ jobs:
           outputs: |
             profile/snake.svg?palette=github-light
             profile/snake-dark.svg?palette=github-dark
+
+      # Hugging Face card from the public HF API (no token). On failure the last good card stays.
+      - name: Hugging Face card
+        run: python3 .github/scripts/hf_card.py
 
       - name: Commit cards
         run: |

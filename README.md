@@ -60,6 +60,20 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/cliecy"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-cliecy-FFD21E?logo=huggingface&logoColor=white&style=flat-square"></a>
+  <a href="https://huggingface.co/spaces/cliecy/dashboard"><img alt="HF dashboard" src="https://img.shields.io/badge/dashboard-live-4493f8?logo=huggingface&logoColor=white&style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/cliecy/dashboard">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cliecy/cliecy/main/profile/hf-dark.svg">
+      <img alt="cliecy on Hugging Face: models, quant types, downloads and likes" src="https://raw.githubusercontent.com/cliecy/cliecy/main/profile/hf.svg" width="740">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://ghfind.com/u/cliecy?ref=badge#gh-light-mode-only"><img alt="GitHub Roast score card" src="https://ghfind.com/api/card/mini/cliecy?variant=radar&theme=light" width="440"></a>
   <a href="https://ghfind.com/u/cliecy?ref=badge#gh-dark-mode-only"><img alt="GitHub Roast score card" src="https://ghfind.com/api/card/mini/cliecy?variant=radar&theme=dark" width="440"></a>
 </p>
