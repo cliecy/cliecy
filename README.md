@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cgo%2Cpy%2Crust%2Cts%2Cjs%2Ctauri%2Ccss%2Cbash%2Cnix%2Clinux%2Capple&theme=dark">
-    <img alt="Swift, Go, Python, Rust, TypeScript, JavaScript, Tauri, CSS, Bash, Nix, Linux, macOS" src="https://skillicons.dev/icons?i=swift%2Cgo%2Cpy%2Crust%2Cts%2Cjs%2Ctauri%2Ccss%2Cbash%2Cnix%2Clinux%2Capple&theme=light" height="44">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cgo%2Cpy%2Crust%2Cts%2Cjs%2Ctauri%2Ccss%2Cbash%2Clinux%2Capple&theme=dark">
+    <img alt="Swift, Go, Python, Rust, TypeScript, JavaScript, Tauri, CSS, Bash, Linux, macOS" src="https://skillicons.dev/icons?i=swift%2Cgo%2Cpy%2Crust%2Cts%2Cjs%2Ctauri%2Ccss%2Cbash%2Clinux%2Capple&theme=light" height="44">
   </picture>
 </p>
 
