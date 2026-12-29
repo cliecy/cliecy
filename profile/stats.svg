@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">cliecy&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 27, Total Commits  : 1570, Total PRs: 242, Total Issues: 76, Contributed to (last year): 9</desc>
+        <desc id="descId">Total Stars Earned: 27, Total Commits  : 1571, Total PRs: 253, Total Issues: 76, Contributed to (last year): 20</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.35433832799998;
+        stroke-dashoffset: 82.03428518764274;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >242</text>
+      >253</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >9</text>
+      >20</text>
     </g>
   </g>
     </svg>
